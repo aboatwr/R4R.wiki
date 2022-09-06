@@ -2,6 +2,8 @@
 
 [Reference](https:/www.go-fair.org/fair-principles/)
 
+Goal: Make your own checklist for FAIR data
+
 ### FAIR stands for: Findable, Accessible, Interoperable, Reusable 
 #### FAIR is a set of principles to ensure that data are shared in a way that enables & enhances reuse by humans and machines. These principles act as a spectrum/continuum to be applied to research. 
 * Finable means that the data and materials have metadata assigned with a unique identifier -- this is where the majority of the work as a researcher takes place 
