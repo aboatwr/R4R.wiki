@@ -6,11 +6,12 @@
 #### FAIR is a set of principles to ensure that data are shared in a way that enables & enhances reuse by humans and machines. These principles act as a spectrum/continuum to be applied to research. 
 * Finable means that the data and materials have metadata assigned with a unique identifier -- this is where the majority of the work as a researcher takes place 
 * Accessible means that data and metadata is stored in a trusted repository with an open and free protocol which is accessible by machines and humans 
+Checklist: 
 * Interoperable means that the data can be easily referenced and linked 
 * Reusable means that the data can be easily reused by other researchers 
 
 #### FAIR emerged from a life sciences at a workshop in 2014 that echoed the prior work of other research organizations such as the OECD
-### How to use fair: Applying the FAIR Data Principles starts from good data management and documentation practices used throughout your research 
+### How to use FAIR: Applying the FAIR Data Principles starts from good data management and documentation practices used throughout your research 
 
 ## Fair vs. Open 
 #### FAIR data does not have to be open 
@@ -28,3 +29,9 @@
 Checklist: 
 * Persistent ID?
 * Metadata Online?
+
+## Accessible 
+* (meta)data are retrievable by their identifier 
+Checklist: 
+- Data online?
+- Restrictions where needed?
