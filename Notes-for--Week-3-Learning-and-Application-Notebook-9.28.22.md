@@ -13,3 +13,10 @@ Need some sort of hierarchy and clearly assigned roles but also flexibility.
 * what to do in a team that is dysfunctional?
 lemon lab 
 finding solutions - brining in experts/consultants 
+
+* research objects
+somewhere where other can completely reproduce your research 
+is this what a container is?
+
+* helpful 
+best practices
